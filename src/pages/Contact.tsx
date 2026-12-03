@@ -99,7 +99,7 @@ const Contact = () => {
                   // plain text (href undefined) rather than a dead link.
                   { icon: MapPin, title: 'Location', content: '8 Erb Street West, Waterloo, ON N2L 1S7', href: undefined, external: false },
                   { icon: Mail, title: 'Email', content: 'hello@madrassocial.ca', href: 'mailto:hello@madrassocial.ca', external: false },
-                  // Phone is PENDING — the row is omitted entirely until the number lands.
+                  { icon: Phone, title: 'Phone', content: '(548) 558-3841', href: 'tel:+15485583841', external: false },
                 ].map((item) => {
                   const Comp = item.href ? 'a' : 'div';
                   return (
