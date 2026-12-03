@@ -16,8 +16,8 @@ export const SITE = {
   name: 'Madras Social',
   legalName: 'Madras Social',
 
-  phone: 'PENDING',          // E.164, e.g. +15195550100
-  phoneDisplay: 'PENDING',   // e.g. (519) 555-0100
+  phone: '+15485583841',     // E.164
+  phoneDisplay: '(548) 558-3841',
 
   email: 'hello@madrassocial.ca',
 
