@@ -22,10 +22,8 @@ var SHARED_TOKEN = 'mami-catering-2026';
 // is verified under Gmail > Settings > Accounts > "Send mail as" on the account
 // running this script. Run listAliases() to check.
 var SEND_AS = 'hello@madrassocial.ca';
-// PENDING — Madras Social's number has not been supplied. While this is empty
-// the confirmation email omits the "call us" line rather than printing a
-// Madras Mami number. See PENDING.md.
-var PHONE = '';
+// Shown in the enquirer's confirmation email ("call us on ...").
+var PHONE = '(548) 558-3841';
 // The branded email design lives on the website, so it can be changed by
 // deploying the site — this script does not need re-pasting for design edits.
 var TEMPLATE_URL = 'https://www.madrassocial.ca/catering/email-template.html';
