@@ -123,6 +123,7 @@ const HomeFooter = () => {
             <address className="not-italic flex flex-col gap-3">
               <p className="font-accent text-[13px] leading-[1.7]" style={{ color: cream }}>8 Erb Street West<br />Waterloo, ON N2L 1S7</p>
               <a href="mailto:hello@madrassocial.ca" className="font-accent text-[13px] hover:opacity-100 transition-opacity" style={{ color: cream }}>hello@madrassocial.ca</a>
+              <a href="tel:+15485583841" className="font-accent text-[13px] hover:opacity-100 transition-opacity" style={{ color: cream }}>(548) 558-3841</a>
             </address>
           </div>
 
@@ -171,6 +172,7 @@ const HomeFooter = () => {
             <address className="not-italic flex flex-col" style={{ gap: '2px' }}>
               <p className="font-accent" style={{ color: cream, fontSize: '12px', lineHeight: 1.5 }}>8 Erb Street West, Waterloo, ON N2L 1S7</p>
               <a href="mailto:hello@madrassocial.ca" className="font-accent" style={{ color: cream, fontSize: '12px', lineHeight: 1.6 }}>hello@madrassocial.ca</a>
+              <a href="tel:+15485583841" className="font-accent" style={{ color: cream, fontSize: '12px', lineHeight: 1.6 }}>(548) 558-3841</a>
             </address>
           </div>
         </div>
