@@ -181,7 +181,7 @@ const EventEnquiryForm = ({ def }: { def: EventFormDef }) => {
     if (bothFailed) {
       toast({
         title: "That didn't go through",
-        description: 'Please try again, or call us at (905) 913-5900.',
+        description: 'Please try again, or call us at (548) 558-3841.',
         variant: 'destructive',
       });
       return;
